@@ -1,0 +1,54 @@
+EMERGENCY RESOURCE FINDER - FLOWCHART
+
+START
+  |
+  v
+Display project title and sample-data warning
+  |
+  v
+Display available locations
+  |
+  v
+Read source location
+  |
+  v
+Is source location valid?
+  | No
+  +----> Display error ----> END
+  |
+ Yes
+  |
+  v
+Display emergency-service menu
+  |
+  v
+Read service choice
+  |
+  v
+Is service choice valid?
+  | No
+  +----> Display error ----> END
+  |
+ Yes
+  |
+  v
+Run Dijkstra from source location
+  |
+  v
+Get shortest distances and parent nodes
+  |
+  v
+Compare distances to resources in selected category
+  |
+  v
+Is a reachable resource found?
+  | No
+  +----> Display "No reachable resource" ----> END
+  |
+ Yes
+  |
+  v
+Display nearest resource, distance and route
+  |
+  v
+END
