@@ -7,6 +7,7 @@ using namespace std;
 
 // Print the route by following parentNode[] from target to source.
 void printPath(int target) {
+    
     int path[V];
     int length = 0;
     int current = target;
@@ -60,5 +61,5 @@ void findNearestResource(int source, string serviceName,
          << " km (sample data)\\n";
     cout << "Shortest route: ";
     printPath(target);
-    cout << "\\n===================================\\n";
+    cout << "\\n==========================\\n";
 }
