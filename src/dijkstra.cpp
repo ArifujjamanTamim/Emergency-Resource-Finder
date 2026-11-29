@@ -25,6 +25,7 @@ void dijkstra(int source) {
                 minimum = distArray[i];
                 u = i;
             }
+            
         }
 
         if (u == -1) {
